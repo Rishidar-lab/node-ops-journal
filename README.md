@@ -1,5 +1,9 @@
 # node-ops-journal
 
-Personal journal of Web3 infrastructure experiments — including **zkVM/testnet research, node-operation logs, EVM tooling notes**, and network participation documentation.
+## Status
 
-All entries are research and learning notes, not production infrastructure guides.
+**ARCHIVED — never populated.**
+
+This repository was created on 2026-06-12 as a placeholder for Web3 node-operation and testnet experiment notes. No code, notes, or templates were ever committed beyond this README. It is archived read-only to keep the account inventory honest; it is a candidate for deletion and has no dependents.
+
+Active work lives in the repositories listed on the [Rishidar-lab profile](https://github.com/Rishidar-lab).
